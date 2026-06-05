@@ -1,0 +1,38 @@
+{
+  "name": "pi-council",
+  "version": "0.1.0",
+  "description": "Multi-agent democratic implementation workflow extension for Pi.",
+  "license": "MIT",
+  "author": "George Miroshnykov <george.miroshnykov@gmail.com>",
+  "homepage": "https://github.com/gmiroshnykov/pi-council#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gmiroshnykov/pi-council.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gmiroshnykov/pi-council/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "multi-agent",
+    "council",
+    "democratic-workflow",
+    "coding-agent"
+  ],
+  "type": "module",
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "files": [
+    "extensions/",
+    "README.md",
+    "LICENSE"
+  ]
+}
