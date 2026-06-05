@@ -2,6 +2,42 @@
 
 Experimental implementation of the Multi-Agent Democratic Implementation Workflow PRD.
 
+## Installation
+
+You do **not** have to publish this package to npm. Pi can install packages directly from git.
+
+Install globally from GitHub:
+
+```bash
+pi install git:github.com/gmiroshnykov/pi-council
+```
+
+Or pin to a tag/commit:
+
+```bash
+pi install git:github.com/gmiroshnykov/pi-council@v0.1.0
+```
+
+Install for only the current project:
+
+```bash
+pi install -l git:github.com/gmiroshnykov/pi-council
+```
+
+For local development without installing:
+
+```bash
+pi -e /Users/gmiroshnykov/Projects/pi-council
+```
+
+After installing or changing the extension, restart Pi or run:
+
+```text
+/reload
+```
+
+Publishing to npm is optional. It is useful for versioned releases and package-gallery discoverability, but git installation is enough for normal use.
+
 ## Command
 
 ```text
